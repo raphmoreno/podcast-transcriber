@@ -1,0 +1,9 @@
+requests==2.31.0
+pydub==0.25.1
+openai==1.76.0
+python-dotenv==1.0.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.118.0
+assemblyai==0.28.0
+gdown==4.7.1 
